@@ -53,7 +53,7 @@ class SplashController extends GetxController with SingleGetTickerProviderMixin 
 
   Future<void> _navigateToDashboard() async {
     await Future.delayed(const Duration(seconds: 5));
-    Get.offAllNamed(AppRoutes.settings);
+    Get.offAllNamed(AppRoutes.dashboard);
   }
 
   Future<void> _startAnimations() async {

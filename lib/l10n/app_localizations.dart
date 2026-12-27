@@ -478,6 +478,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'We couldn\'t find anything matching your request.'**
   String get emptyDesc;
+
+  /// No description provided for @task.
+  ///
+  /// In en, this message translates to:
+  /// **'Task'**
+  String get task;
+
+  /// No description provided for @profile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get profile;
+
+  /// No description provided for @myTasks.
+  ///
+  /// In en, this message translates to:
+  /// **'My Tasks'**
+  String get myTasks;
+
+  /// No description provided for @myProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'My Profile'**
+  String get myProfile;
+
+  /// No description provided for @homeEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to Show Yet'**
+  String get homeEmptyTitle;
+
+  /// No description provided for @homeEmptyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates and content will appear here once they\'re available.'**
+  String get homeEmptyDesc;
+
+  /// No description provided for @taskEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No Tasks Yet'**
+  String get taskEmptyTitle;
+
+  /// No description provided for @taskEmptyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks you create will show up here to help you stay organized.'**
+  String get taskEmptyDesc;
+
+  /// No description provided for @profileEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Profile Is Empty'**
+  String get profileEmptyTitle;
+
+  /// No description provided for @profileEmptyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile details will appear here once your account is set up.'**
+  String get profileEmptyDesc;
+
+  /// No description provided for @taskLoadErrorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t Load Tasks'**
+  String get taskLoadErrorTitle;
+
+  /// No description provided for @taskLoadErrorDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong while loading your tasks. Please try again.'**
+  String get taskLoadErrorDesc;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retry;
+
+  /// No description provided for @taskDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Task Details'**
+  String get taskDetails;
+
+  /// No description provided for @description.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get description;
+
+  /// No description provided for @assignedToUser.
+  ///
+  /// In en, this message translates to:
+  /// **'User {userId}'**
+  String assignedToUser(int userId);
+
+  /// No description provided for @taskNotFoundTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Task Not Found'**
+  String get taskNotFoundTitle;
+
+  /// No description provided for @taskNotFoundDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t find the details for this task.'**
+  String get taskNotFoundDesc;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

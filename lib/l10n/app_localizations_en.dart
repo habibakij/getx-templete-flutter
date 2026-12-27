@@ -199,4 +199,60 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get emptyDesc => 'We couldn\'t find anything matching your request.';
+
+  @override
+  String get task => 'Task';
+
+  @override
+  String get profile => 'Profile';
+
+  @override
+  String get myTasks => 'My Tasks';
+
+  @override
+  String get myProfile => 'My Profile';
+
+  @override
+  String get homeEmptyTitle => 'Nothing to Show Yet';
+
+  @override
+  String get homeEmptyDesc => 'Updates and content will appear here once they\'re available.';
+
+  @override
+  String get taskEmptyTitle => 'No Tasks Yet';
+
+  @override
+  String get taskEmptyDesc => 'Tasks you create will show up here to help you stay organized.';
+
+  @override
+  String get profileEmptyTitle => 'Your Profile Is Empty';
+
+  @override
+  String get profileEmptyDesc => 'Your profile details will appear here once your account is set up.';
+
+  @override
+  String get taskLoadErrorTitle => 'Couldn\'t Load Tasks';
+
+  @override
+  String get taskLoadErrorDesc => 'Something went wrong while loading your tasks. Please try again.';
+
+  @override
+  String get retry => 'Retry';
+
+  @override
+  String get taskDetails => 'Task Details';
+
+  @override
+  String get description => 'Description';
+
+  @override
+  String assignedToUser(int userId) {
+    return 'User $userId';
+  }
+
+  @override
+  String get taskNotFoundTitle => 'Task Not Found';
+
+  @override
+  String get taskNotFoundDesc => 'We couldn\'t find the details for this task.';
 }

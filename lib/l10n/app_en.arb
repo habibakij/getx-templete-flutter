@@ -63,5 +63,30 @@
   "today": "Today",
   "previous": "Previous",
   "emptyTitle": "Nothing Here Yet",
-  "emptyDesc": "We couldn't find anything matching your request."
+  "emptyDesc": "We couldn't find anything matching your request.",
+  "task": "Task",
+  "profile": "Profile",
+  "myTasks": "My Tasks",
+  "myProfile": "My Profile",
+  "homeEmptyTitle": "Nothing to Show Yet",
+  "homeEmptyDesc": "Updates and content will appear here once they're available.",
+  "taskEmptyTitle": "No Tasks Yet",
+  "taskEmptyDesc": "Tasks you create will show up here to help you stay organized.",
+  "profileEmptyTitle": "Your Profile Is Empty",
+  "profileEmptyDesc": "Your profile details will appear here once your account is set up.",
+  "taskLoadErrorTitle": "Couldn't Load Tasks",
+  "taskLoadErrorDesc": "Something went wrong while loading your tasks. Please try again.",
+  "retry": "Retry",
+  "taskDetails": "Task Details",
+  "description": "Description",
+  "assignedToUser": "User {userId}",
+  "@assignedToUser": {
+    "placeholders": {
+      "userId": {
+        "type": "int"
+      }
+    }
+  },
+  "taskNotFoundTitle": "Task Not Found",
+  "taskNotFoundDesc": "We couldn't find the details for this task."
 }
