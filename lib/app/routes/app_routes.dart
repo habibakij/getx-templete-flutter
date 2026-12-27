@@ -5,4 +5,5 @@ abstract class AppRoutes {
   static const scan = '/scan';
   static const history = '/history';
   static const settings = '/settings';
+  static const taskDetails = '/task-details';
 }

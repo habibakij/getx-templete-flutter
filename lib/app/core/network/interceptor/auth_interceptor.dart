@@ -11,13 +11,15 @@ final class AuthInterceptor extends Interceptor {
   final storage = Get.find<SecureStorageService>();
   AuthInterceptor(this._dio);
   Completer<String>? _refreshCompleter;
-  static const _publicPaths = {ApiEndpoints.login, ApiEndpoints.refreshToken};
+  static const _publicPaths = {ApiEndpoints.refreshToken};
 
   @override
   Future<void> onRequest(RequestOptions options, RequestInterceptorHandler handler) async {
     if (_isPublic(options.path)) return handler.next(options);
-    final token = storage.getAccessToken();
-    options.headers['Authorization'] = 'Bearer $token';
+    final token = await storage.getAccessToken();
+    if (token != null && token.isNotEmpty) {
+      options.headers['Authorization'] = 'Bearer $token';
+    }
     handler.next(options);
   }
 
@@ -38,7 +40,7 @@ final class AuthInterceptor extends Interceptor {
     _refreshCompleter = Completer<String>();
 
     try {
-      final refreshToken = storage.getRefreshToken();
+      final refreshToken = await storage.getRefreshToken();
       final res = await _dio.post(ApiEndpoints.refreshToken, data: {'refresh_token': refreshToken});
       final newAccess = res.data['access_token'] as String;
       final newRefresh = res.data['refresh_token'] as String;

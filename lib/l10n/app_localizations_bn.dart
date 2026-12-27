@@ -199,4 +199,60 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get emptyDesc => 'আমরা আপনার অনুরোধের সাথে মেলে এমন কিছু খুঁজে পাইনি।';
+
+  @override
+  String get task => 'টাস্ক';
+
+  @override
+  String get profile => 'প্রোফাইল';
+
+  @override
+  String get myTasks => 'আমার টাস্ক';
+
+  @override
+  String get myProfile => 'আমার প্রোফাইল';
+
+  @override
+  String get homeEmptyTitle => 'এখনো দেখানোর মতো কিছু নেই';
+
+  @override
+  String get homeEmptyDesc => 'আপডেট ও কনটেন্ট পাওয়া গেলে এখানে দেখা যাবে।';
+
+  @override
+  String get taskEmptyTitle => 'এখনো কোনো টাস্ক নেই';
+
+  @override
+  String get taskEmptyDesc => 'আপনার তৈরি করা টাস্কগুলো এখানে দেখা যাবে, যাতে সবকিছু গুছিয়ে রাখতে পারেন।';
+
+  @override
+  String get profileEmptyTitle => 'আপনার প্রোফাইল এখনো খালি';
+
+  @override
+  String get profileEmptyDesc => 'আপনার অ্যাকাউন্ট সেট আপ হলে প্রোফাইলের তথ্য এখানে দেখা যাবে।';
+
+  @override
+  String get taskLoadErrorTitle => 'টাস্ক লোড করা যায়নি';
+
+  @override
+  String get taskLoadErrorDesc => 'টাস্ক লোড করার সময় একটি সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।';
+
+  @override
+  String get retry => 'আবার চেষ্টা করুন';
+
+  @override
+  String get taskDetails => 'টাস্কের বিস্তারিত';
+
+  @override
+  String get description => 'বিবরণ';
+
+  @override
+  String assignedToUser(int userId) {
+    return 'ইউজার $userId';
+  }
+
+  @override
+  String get taskNotFoundTitle => 'টাস্ক পাওয়া যায়নি';
+
+  @override
+  String get taskNotFoundDesc => 'এই টাস্কের বিস্তারিত তথ্য খুঁজে পাওয়া যায়নি।';
 }

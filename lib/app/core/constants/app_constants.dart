@@ -34,6 +34,9 @@ class AppConstants {
   static const double maxTransactionAmount = 50000.0;
   static const int transactionPageSize = 20;
 
+  // Pagination
+  static const int postPageSize = 10;
+
   // Token
   static const int tokenRefreshBufferSeconds = 60;
   static const String placeHolderImage = "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png";
