@@ -1,6 +1,6 @@
 import 'package:flutter/animation.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/routes/app_routes.dart';
+import 'package:getx_template/app/routes/app_routes.dart';
 
 class SplashController extends GetxController with SingleGetTickerProviderMixin {
   late AnimationController logoController;

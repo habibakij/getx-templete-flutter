@@ -1,20 +1,20 @@
 import 'package:flex_color_picker/flex_color_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/extension/app_extension.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
-import 'package:price_sense/app/core/widget/app_button.dart';
-import 'package:price_sense/app/core/widget/central_app_bar.dart';
-import 'package:price_sense/app/core/widget/custom_divider.dart';
-import 'package:price_sense/app/core/widget/section_sub_title.dart';
-import 'package:price_sense/app/core/widget/section_title.dart';
-import 'package:price_sense/app/data/model/local/segment.dart';
-import 'package:price_sense/app/modules/settings/controllers/settings_controller.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/color_tile.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/segment_tile.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/settings_card.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/switch_tile.dart';
-import 'package:price_sense/l10n/app_localizations.dart';
+import 'package:getx_template/app/core/extension/app_extension.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/widget/app_button.dart';
+import 'package:getx_template/app/core/widget/central_app_bar.dart';
+import 'package:getx_template/app/core/widget/custom_divider.dart';
+import 'package:getx_template/app/core/widget/section_sub_title.dart';
+import 'package:getx_template/app/core/widget/section_title.dart';
+import 'package:getx_template/app/data/model/local/segment.dart';
+import 'package:getx_template/app/modules/settings/controllers/settings_controller.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/color_tile.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/segment_tile.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/settings_card.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/switch_tile.dart';
+import 'package:getx_template/l10n/app_localizations.dart';
 
 class SettingsView extends GetView<SettingsController> {
   const SettingsView({super.key});
@@ -28,10 +28,14 @@ class SettingsView extends GetView<SettingsController> {
         titleWidgets: SectionHeader(label: l10n?.settings ?? ''),
         actions: [
           IconButton(
-            icon: Icon(controller.themeMode == AppThemeMode.dark ? Icons.light_mode_rounded : Icons.dark_mode_rounded),
+            icon: Icon(controller.themeMode == AppThemeMode.dark
+                ? Icons.light_mode_rounded
+                : Icons.dark_mode_rounded),
             tooltip: 'Toggle Theme',
             onPressed: () {
-              controller.setThemeMode(controller.themeMode == AppThemeMode.dark ? AppThemeMode.light : AppThemeMode.dark);
+              controller.setThemeMode(controller.themeMode == AppThemeMode.dark
+                  ? AppThemeMode.light
+                  : AppThemeMode.dark);
             },
           ),
           const SizedBox(width: 8),
@@ -54,7 +58,8 @@ class SettingsView extends GetView<SettingsController> {
                 title: l10n?.theme ?? '',
                 options: [
                   Segment(Icons.light_mode_rounded, l10n?.lightTheme ?? '', AppThemeMode.light),
-                  Segment(Icons.settings_suggest_rounded, l10n?.systemTheme ?? '', AppThemeMode.system),
+                  Segment(
+                      Icons.settings_suggest_rounded, l10n?.systemTheme ?? '', AppThemeMode.system),
                   Segment(Icons.dark_mode_rounded, l10n?.darkTheme ?? '', AppThemeMode.dark),
                 ],
                 selected: controller.themeMode,
@@ -136,9 +141,19 @@ class SettingsView extends GetView<SettingsController> {
           ),
           SettingsCard(
             children: [
-              SwitchTile(icon: Icons.fingerprint_rounded, title: l10n?.biometric ?? '', subtitle: l10n?.biometricSubtitle ?? '', value: controller.biometric, onChanged: controller.setBiometric),
+              SwitchTile(
+                  icon: Icons.fingerprint_rounded,
+                  title: l10n?.biometric ?? '',
+                  subtitle: l10n?.biometricSubtitle ?? '',
+                  value: controller.biometric,
+                  onChanged: controller.setBiometric),
               const CustomDivider(),
-              SwitchTile(icon: Icons.lock_clock_rounded, title: l10n?.autoLock ?? '', subtitle: l10n?.autoLockSubtitle ?? '', value: controller.autoLock, onChanged: controller.setAutoLock),
+              SwitchTile(
+                  icon: Icons.lock_clock_rounded,
+                  title: l10n?.autoLock ?? '',
+                  subtitle: l10n?.autoLockSubtitle ?? '',
+                  value: controller.autoLock,
+                  onChanged: controller.setAutoLock),
             ],
           ),
 
@@ -154,11 +169,17 @@ class SettingsView extends GetView<SettingsController> {
                 contentPadding: EdgeInsets.zero,
                 leading: Container(
                   padding: const EdgeInsets.all(8),
-                  decoration: BoxDecoration(color: Theme.of(context).colorScheme.primaryContainer, borderRadius: BorderRadius.circular(10)),
-                  child: Icon(Icons.info_outline_rounded, color: Theme.of(context).colorScheme.onPrimaryContainer, size: 20),
+                  decoration: BoxDecoration(
+                      color: Theme.of(context).colorScheme.primaryContainer,
+                      borderRadius: BorderRadius.circular(10)),
+                  child: Icon(Icons.info_outline_rounded,
+                      color: Theme.of(context).colorScheme.onPrimaryContainer, size: 20),
                 ),
                 title: Text(l10n?.version ?? ''),
-                trailing: Chip(label: const Text('1.0.0'), backgroundColor: Theme.of(context).colorScheme.secondaryContainer, side: BorderSide.none),
+                trailing: Chip(
+                    label: const Text('1.0.0'),
+                    backgroundColor: Theme.of(context).colorScheme.secondaryContainer,
+                    side: BorderSide.none),
               ),
             ],
           ),
@@ -176,9 +197,12 @@ class SettingsView extends GetView<SettingsController> {
                   title: Text(l10n?.resetSettings ?? ''),
                   content: Text(l10n?.resetConfirm ?? ''),
                   actions: [
-                    TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(l10n?.cancel ?? '')),
+                    TextButton(
+                        onPressed: () => Navigator.pop(ctx, false),
+                        child: Text(l10n?.cancel ?? '')),
                     FilledButton(
-                      style: FilledButton.styleFrom(backgroundColor: Theme.of(ctx).colorScheme.error),
+                      style:
+                          FilledButton.styleFrom(backgroundColor: Theme.of(ctx).colorScheme.error),
                       onPressed: () {
                         controller.resetToDefaults();
                         Navigator.pop(ctx, true);
@@ -211,7 +235,11 @@ class SettingsView extends GetView<SettingsController> {
             wheelSubheading: Text('Wheel', style: Theme.of(ctx).textTheme.bodySmall),
             showColorCode: true,
             colorCodeHasColor: true,
-            pickersEnabled: const {ColorPickerType.primary: true, ColorPickerType.accent: true, ColorPickerType.wheel: true},
+            pickersEnabled: const {
+              ColorPickerType.primary: true,
+              ColorPickerType.accent: true,
+              ColorPickerType.wheel: true
+            },
           ),
         ),
         actions: [

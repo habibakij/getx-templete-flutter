@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
 
 class BuildProgressBar extends StatelessWidget {
   final Animation<double> progressAnimation;

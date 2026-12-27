@@ -3,7 +3,7 @@ import 'dart:math';
 
 import 'package:crypto/crypto.dart';
 import 'package:dio/dio.dart';
-import 'package:price_sense/app/core/constants/app_constants.dart';
+import 'package:getx_template/app/core/constants/app_constants.dart';
 
 // Interceptor ③: Request signing (HMAC-SHA256)
 //

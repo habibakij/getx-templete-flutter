@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
-import 'package:price_sense/app/modules/splash/controllers/splash_controller.dart';
-import 'package:price_sense/app/modules/splash/views/widgets/build_background.dart';
-import 'package:price_sense/app/modules/splash/views/widgets/build_floating_logo.dart';
-import 'package:price_sense/app/modules/splash/views/widgets/build_progress_bar.dart';
-import 'package:price_sense/app/modules/splash/views/widgets/build_text_title.dart';
-import 'package:price_sense/app/modules/splash/views/widgets/floating_shadow.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/modules/splash/controllers/splash_controller.dart';
+import 'package:getx_template/app/modules/splash/views/widgets/build_background.dart';
+import 'package:getx_template/app/modules/splash/views/widgets/build_floating_logo.dart';
+import 'package:getx_template/app/modules/splash/views/widgets/build_progress_bar.dart';
+import 'package:getx_template/app/modules/splash/views/widgets/build_text_title.dart';
+import 'package:getx_template/app/modules/splash/views/widgets/floating_shadow.dart';
 
 class SplashView extends GetView<SplashController> {
   const SplashView({super.key});

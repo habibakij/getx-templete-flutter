@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:dio/dio.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/network/api_endpoint.dart';
-import 'package:price_sense/app/core/service/secure_store_service.dart';
-import 'package:price_sense/app/core/widget/app_snack_bar.dart';
+import 'package:getx_template/app/core/network/api_endpoint.dart';
+import 'package:getx_template/app/core/service/secure_store_service.dart';
+import 'package:getx_template/app/core/widget/app_snack_bar.dart';
 
 final class AuthInterceptor extends Interceptor {
   final Dio _dio;

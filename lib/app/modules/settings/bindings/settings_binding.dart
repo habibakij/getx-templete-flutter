@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:price_sense/app/modules/settings/controllers/settings_controller.dart';
+import 'package:getx_template/app/modules/settings/controllers/settings_controller.dart';
 
 class SettingsBinding extends Bindings {
   @override

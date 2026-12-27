@@ -1,7 +1,7 @@
-import 'package:price_sense/app/core/network/api_client.dart';
-import 'package:price_sense/app/core/network/api_endpoint.dart';
-import 'package:price_sense/app/data/model/remote/response_model/product_model.dart';
-import 'package:price_sense/app/data/model/remote/response_model/scan_product_model.dart';
+import 'package:getx_template/app/core/network/api_client.dart';
+import 'package:getx_template/app/core/network/api_endpoint.dart';
+import 'package:getx_template/app/data/model/remote/response_model/product_model.dart';
+import 'package:getx_template/app/data/model/remote/response_model/scan_product_model.dart';
 
 class DashboardRepository {
   Future<List<ProductModel?>> getAllProduct() async {

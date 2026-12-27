@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
-import 'package:price_sense/app/core/theme/app_style.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/theme/app_style.dart';
 
 class AppTextField extends StatelessWidget {
   final TextEditingController controller;
@@ -31,7 +31,35 @@ class AppTextField extends StatelessWidget {
   final Function()? onTap;
   final EdgeInsetsGeometry contentPadding;
 
-  const AppTextField({super.key, required this.controller, this.labelText, this.hintText, this.errorText, this.prefixText, this.autofillHints, this.validator, this.maxLength, this.maxLines = 1, this.readOnly = false, this.obscureText = false, this.needToValidator = true, this.enable = true, this.inputFormatters, this.prefixIcon, this.suffixIcon, this.labelStyle, this.inputTextStyle, this.hintStyle, this.prefixTextStyle, this.keyboardType = TextInputType.text, this.textInputAction = TextInputAction.next, this.focusNode, this.onFieldSubmitted, this.onChanged, this.onTap, this.contentPadding = const EdgeInsets.symmetric(horizontal: 16, vertical: 8)});
+  const AppTextField(
+      {super.key,
+      required this.controller,
+      this.labelText,
+      this.hintText,
+      this.errorText,
+      this.prefixText,
+      this.autofillHints,
+      this.validator,
+      this.maxLength,
+      this.maxLines = 1,
+      this.readOnly = false,
+      this.obscureText = false,
+      this.needToValidator = true,
+      this.enable = true,
+      this.inputFormatters,
+      this.prefixIcon,
+      this.suffixIcon,
+      this.labelStyle,
+      this.inputTextStyle,
+      this.hintStyle,
+      this.prefixTextStyle,
+      this.keyboardType = TextInputType.text,
+      this.textInputAction = TextInputAction.next,
+      this.focusNode,
+      this.onFieldSubmitted,
+      this.onChanged,
+      this.onTap,
+      this.contentPadding = const EdgeInsets.symmetric(horizontal: 16, vertical: 8)});
 
   @override
   Widget build(BuildContext context) {
@@ -40,7 +68,9 @@ class AppTextField extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        labelText != null ? Text(labelText ?? "", style: labelStyle ?? AppTextStyles.regular()) : const SizedBox.shrink(),
+        labelText != null
+            ? Text(labelText ?? "", style: labelStyle ?? AppTextStyles.regular())
+            : const SizedBox.shrink(),
         TextFormField(
           controller: controller,
           obscureText: obscureText,
@@ -71,7 +101,8 @@ class AppTextField extends StatelessWidget {
             fillColor: AppColors.greyShade100,
             suffixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
             contentPadding: EdgeInsets.zero,
-            border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
+            border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
             counterText: "",
             helperText: "",
             errorText: errorText,

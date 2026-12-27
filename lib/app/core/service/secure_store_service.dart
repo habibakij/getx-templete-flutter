@@ -1,6 +1,6 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/constants/app_constants.dart';
+import 'package:getx_template/app/core/constants/app_constants.dart';
 
 /// GetX service — lives for the full app lifecycle.
 /// Wraps [FlutterSecureStorage] with platform-specific encryption options.
@@ -33,8 +33,10 @@ class SecureStorageService extends GetxService {
   }
 
   // Auth
-  Future<void> saveAccessToken(String token) async => await _save(AppConstants.accessTokenKey, token);
-  Future<void> saveRefreshToken(String token) async => await _save(AppConstants.refreshTokenKey, token);
+  Future<void> saveAccessToken(String token) async =>
+      await _save(AppConstants.accessTokenKey, token);
+  Future<void> saveRefreshToken(String token) async =>
+      await _save(AppConstants.refreshTokenKey, token);
   Future<void> saveUserId(String id) async => await _save(AppConstants.userIdKey, id);
 
   Future<String?> getAccessToken() async => await _get(AppConstants.accessTokenKey);
@@ -45,7 +47,8 @@ class SecureStorageService extends GetxService {
   Future<void> saveTheme(String value) async => await _save(AppConstants.sTheme, value);
   Future<void> saveLocale(String value) async => await _save(AppConstants.sLocale, value);
   Future<void> saveColor(String value) async => await _save(AppConstants.sPrimaryColor, value);
-  Future<void> saveNotification(String value) async => await _save(AppConstants.sNotifications, value);
+  Future<void> saveNotification(String value) async =>
+      await _save(AppConstants.sNotifications, value);
   Future<void> saveTextSize(String value) async => await _save(AppConstants.sTextSize, value);
   Future<void> saveSound(String value) async => await _save(AppConstants.sSound, value);
   Future<void> saveVibrate(String value) async => await _save(AppConstants.sVibration, value);

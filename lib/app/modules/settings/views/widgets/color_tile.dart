@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/icon_box.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/icon_box.dart';
 
 class ColorTile extends StatelessWidget {
   final IconData icon;
@@ -8,7 +8,13 @@ class ColorTile extends StatelessWidget {
   final Color color;
   final VoidCallback onTap;
 
-  const ColorTile({super.key, required this.icon, required this.title, required this.subtitle, required this.color, required this.onTap});
+  const ColorTile(
+      {super.key,
+      required this.icon,
+      required this.title,
+      required this.subtitle,
+      required this.color,
+      required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -26,8 +32,12 @@ class ColorTile extends StatelessWidget {
           decoration: BoxDecoration(
             color: color,
             shape: BoxShape.circle,
-            border: Border.all(color: Theme.of(context).colorScheme.outline.withValues(alpha: 0.4), width: 2),
-            boxShadow: [BoxShadow(color: color.withValues(alpha: 0.4), blurRadius: 8, offset: const Offset(0, 2))],
+            border: Border.all(
+                color: Theme.of(context).colorScheme.outline.withValues(alpha: 0.4), width: 2),
+            boxShadow: [
+              BoxShadow(
+                  color: color.withValues(alpha: 0.4), blurRadius: 8, offset: const Offset(0, 2))
+            ],
           ),
         ),
       ),

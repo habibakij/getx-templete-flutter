@@ -2,20 +2,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/binding/initial_binding.dart';
+import 'package:getx_template/app/core/binding/initial_binding.dart';
 
-import 'app/core/routes/app_pages.dart';
-import 'app/core/routes/app_routes.dart';
 import 'app/core/service/secure_store_service.dart';
 import 'app/core/theme/app_theme.dart';
 import 'app/modules/settings/controllers/settings_controller.dart';
+import 'app/routes/app_pages.dart';
+import 'app/routes/app_routes.dart';
 import 'l10n/app_localizations.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   /// Device Orientation
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp, DeviceOrientation.portraitDown]);
+  await SystemChrome.setPreferredOrientations(
+      [DeviceOrientation.portraitUp, DeviceOrientation.portraitDown]);
 
   /// System UI Style
   SystemChrome.setSystemUIOverlayStyle(

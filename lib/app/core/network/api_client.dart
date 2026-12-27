@@ -4,16 +4,16 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:dio/io.dart';
 import 'package:get/get.dart' hide Response;
+import 'package:getx_template/app/core/constants/app_constants.dart';
+import 'package:getx_template/app/core/network/api_endpoint.dart';
+import 'package:getx_template/app/core/network/interceptor/auth_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/connectivity_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/custom_baseurl_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/network_connection_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/request_header_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/response_interceptor.dart';
+import 'package:getx_template/app/core/network/interceptor/retry_interceptor.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
-import 'package:price_sense/app/core/constants/app_constants.dart';
-import 'package:price_sense/app/core/network/api_endpoint.dart';
-import 'package:price_sense/app/core/network/interceptor/auth_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/connectivity_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/custom_baseurl_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/network_connection_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/request_header_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/response_interceptor.dart';
-import 'package:price_sense/app/core/network/interceptor/retry_interceptor.dart';
 
 final class ApiService extends GetxService {
   static ApiService get to => Get.find();
@@ -61,7 +61,8 @@ final class ApiService extends GetxService {
       RetryInterceptor(_dio), // ⑤ retry on transient failures
       ResponseIntegrityInterceptor(), // ⑥ validate response shape
       NetworkConnectionInterceptor(), // ⑦ humanize error messages
-      if (_isDebug) PrettyDioLogger(requestBody: true, responseBody: true, error: true, compact: true),
+      if (_isDebug)
+        PrettyDioLogger(requestBody: true, responseBody: true, error: true, compact: true),
     ]);
   }
 
@@ -75,13 +76,20 @@ final class ApiService extends GetxService {
   }
 
   // Public API
-  Future<Response<T>> get<T>(String path, {Map<String, dynamic>? query, Options? options, String? customBaseUrl}) => _dio.get(path, queryParameters: query, options: _mergeOptions(options, customBaseUrl));
+  Future<Response<T>> get<T>(String path,
+          {Map<String, dynamic>? query, Options? options, String? customBaseUrl}) =>
+      _dio.get(path, queryParameters: query, options: _mergeOptions(options, customBaseUrl));
 
-  Future<Response<T>> post<T>(String path, {dynamic data, Options? options, String? customBaseUrl}) => _dio.post(path, data: data, options: _mergeOptions(options, customBaseUrl));
+  Future<Response<T>> post<T>(String path,
+          {dynamic data, Options? options, String? customBaseUrl}) =>
+      _dio.post(path, data: data, options: _mergeOptions(options, customBaseUrl));
 
-  Future<Response<T>> put<T>(String path, {dynamic data, Options? options, String? customBaseUrl}) => _dio.put(path, data: data, options: _mergeOptions(options, customBaseUrl));
+  Future<Response<T>> put<T>(String path,
+          {dynamic data, Options? options, String? customBaseUrl}) =>
+      _dio.put(path, data: data, options: _mergeOptions(options, customBaseUrl));
 
-  Future<Response<T>> delete<T>(String path, {Options? options, String? customBaseUrl}) => _dio.delete(path, options: _mergeOptions(options, customBaseUrl));
+  Future<Response<T>> delete<T>(String path, {Options? options, String? customBaseUrl}) =>
+      _dio.delete(path, options: _mergeOptions(options, customBaseUrl));
 
   Options _mergeOptions(Options? options, String? customBaseUrl) {
     final extra = {...?options?.extra};

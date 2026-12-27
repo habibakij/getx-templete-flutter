@@ -1,8 +1,8 @@
 import 'package:get/get.dart';
-import 'package:price_sense/app/modules/settings/bindings/settings_binding.dart';
-import 'package:price_sense/app/modules/settings/views/settings_view.dart';
-import 'package:price_sense/app/modules/splash/bindings/splash_binding.dart';
-import 'package:price_sense/app/modules/splash/views/splash_view.dart';
+import 'package:getx_template/app/modules/settings/bindings/settings_binding.dart';
+import 'package:getx_template/app/modules/settings/views/settings_view.dart';
+import 'package:getx_template/app/modules/splash/bindings/splash_binding.dart';
+import 'package:getx_template/app/modules/splash/views/splash_view.dart';
 
 import 'app_routes.dart';
 

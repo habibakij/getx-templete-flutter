@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/core/widget/regular_text.dart';
-import 'package:price_sense/app/core/widget/section_sub_title.dart';
-import 'package:price_sense/app/data/model/local/segment.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/icon_box.dart';
+import 'package:getx_template/app/core/widget/regular_text.dart';
+import 'package:getx_template/app/core/widget/section_sub_title.dart';
+import 'package:getx_template/app/data/model/local/segment.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/icon_box.dart';
 
 class SegmentedTile extends StatelessWidget {
   final IconData icon;
@@ -11,7 +11,13 @@ class SegmentedTile extends StatelessWidget {
   final Object selected;
   final ValueChanged<Object> onChanged;
 
-  const SegmentedTile({super.key, required this.icon, required this.title, required this.options, required this.selected, required this.onChanged});
+  const SegmentedTile(
+      {super.key,
+      required this.icon,
+      required this.title,
+      required this.options,
+      required this.selected,
+      required this.onChanged});
 
   @override
   Widget build(BuildContext context) {

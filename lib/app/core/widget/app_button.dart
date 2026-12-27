@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
 
 class AppButton extends StatelessWidget {
   final Widget titleWidget;
@@ -12,7 +12,17 @@ class AppButton extends StatelessWidget {
   final EdgeInsetsGeometry padding;
   final IconData? prefixIcon;
 
-  const AppButton({super.key, required this.titleWidget, required this.onPressed, this.height = 48, this.borderRadius = 8, this.elevation = 0.5, this.backgroundColor, this.isLoading = false, this.padding = const EdgeInsets.symmetric(horizontal: 16), this.prefixIcon});
+  const AppButton(
+      {super.key,
+      required this.titleWidget,
+      required this.onPressed,
+      this.height = 48,
+      this.borderRadius = 8,
+      this.elevation = 0.5,
+      this.backgroundColor,
+      this.isLoading = false,
+      this.padding = const EdgeInsets.symmetric(horizontal: 16),
+      this.prefixIcon});
 
   @override
   Widget build(BuildContext context) {

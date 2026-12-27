@@ -1,5 +1,5 @@
-import 'package:price_sense/app/modules/splash/controllers/splash_controller.dart';
 import 'package:get/get.dart';
+import 'package:getx_template/app/modules/splash/controllers/splash_controller.dart';
 
 class SplashBinding extends Bindings {
   @override

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/modules/settings/views/widgets/icon_box.dart';
+import 'package:getx_template/app/modules/settings/views/widgets/icon_box.dart';
 
 class SwitchTile extends StatelessWidget {
   final IconData icon;

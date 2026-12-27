@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:price_sense/app/core/constants/image_asset.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/constants/image_asset.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
 
 class BuildFloatingLogo extends StatelessWidget {
   const BuildFloatingLogo({super.key});

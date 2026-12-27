@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:price_sense/app/core/service/secure_store_service.dart';
-import 'package:price_sense/app/core/theme/app_colors.dart';
+import 'package:getx_template/app/core/service/secure_store_service.dart';
+import 'package:getx_template/app/core/theme/app_colors.dart';
 
 enum AppThemeMode { light, dark, system }
 

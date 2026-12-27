@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:price_sense/app/core/constants/app_constants.dart';
-import 'package:price_sense/app/core/widget/app_snack_bar.dart';
+import 'package:getx_template/app/core/constants/app_constants.dart';
+import 'package:getx_template/app/core/widget/app_snack_bar.dart';
 
 final class NetworkConnectionInterceptor extends Interceptor {
   @override
